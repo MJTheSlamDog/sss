@@ -19,7 +19,7 @@ An immersive, browser-based 3D simulation of our solar system built with Three.j
 
 ## 🚀 Demo
 
-Try out the live demo: [Solar System Simulation](https://yourusername.github.io/solar-system-simulation)
+Try out the live demo: [Solar System Simulation](https://mjtheslamdog.github.io/sss/)
 
 ## 🛠️ Technologies Used
 
