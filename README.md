@@ -32,13 +32,13 @@ Try out the live demo: [Solar System Simulation](https://mjtheslamdog.github.io/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/solar-system-simulation.git
+   git clone https://github.com/yourusername/sss.git
    ```
 2 . Navigate to the project directory:
 
  ```BASH
 
-cd solar-system-simulation
+cd sss
 Open index.html in your browser, or use a local server:
  ```
 BASH
